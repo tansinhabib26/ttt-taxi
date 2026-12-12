@@ -171,9 +171,8 @@ The project already contains a workflow (`.github/workflows/deploy.yml`) that bu
 
 1. On your repository, go to **Settings > Pages**.
 2. Under **Build and deployment > Source**, choose **GitHub Actions**.
-3. Go to **Settings > Secrets and variables > Actions > Variables** and add a variable named `ENABLE_PAGES` with the value `true`. (GitHub Pages needs a public repository on a free account.)
-4. Go to the **Actions** tab and open the latest **Deploy to GitHub Pages** run (or push any change to start one).
-5. When it shows a green tick, your site is at `https://tansinhabib26.github.io/ttt-taxi/`.
+3. Go to the **Actions** tab and open the latest **Deploy to GitHub Pages** run (or push any change to start one). GitHub Pages needs a public repository on a free account.
+4. When it shows a green tick, your site is at `https://tansinhabib26.github.io/ttt-taxi/`.
 
 ### Finish up
 

@@ -4,7 +4,7 @@
 
 An Uber-style taxi platform built for the Finnish market: riders book with a fixed price, drivers accept and complete rides, and dispatchers watch the fleet live. It runs as a self-contained demo, or as a multi-company SaaS backed by Supabase.
 
-**Live demo:** _add your link here after deploying (see [docs/GUIDE.md](docs/GUIDE.md))_
+**Live demo:** [tansinhabib26.github.io/ttt-taxi](https://tansinhabib26.github.io/ttt-taxi/) (demo mode: everything runs in your browser, payments are simulated)
 
 <!-- Screenshots: save them in docs/screenshots/ and uncomment these lines.
 ![Booking a ride](docs/screenshots/ride.png)
