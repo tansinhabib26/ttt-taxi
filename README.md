@@ -25,6 +25,10 @@ An Uber-style taxi platform built for the Finnish market: riders book with a fix
 
 The whole interface is available in **Finnish, Swedish and English**.
 
+## Android and iPhone apps
+
+The same app is packaged for Android and iOS with Capacitor (native GPS, icon and splash screen). GitHub Actions builds an installable Android APK and a Google Play bundle on every push, and checks that the iOS project compiles. See [docs/MOBILE.md](docs/MOBILE.md) for how to try it and an honest Google Play and App Store checklist.
+
 ## Built for Finland
 
 These rules were checked against official sources in December 2026.
@@ -64,7 +68,7 @@ e2e/           Playwright browser tests
 
 ## Tech stack
 
-React 19, TypeScript, Vite, Leaflet with OpenStreetMap, OSRM routing, Supabase (Postgres, Auth, Realtime), Vitest, PGlite, Playwright, axe-core, Sentry (optional), GitHub Actions, Vercel.
+React 19, TypeScript, Vite, Leaflet with OpenStreetMap, OSRM routing, Supabase (Postgres, Auth, Realtime), Vitest, PGlite, Playwright, axe-core, Sentry (optional), Capacitor (Android and iOS), GitHub Actions, Vercel.
 
 ## Testing
 
