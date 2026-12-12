@@ -30,3 +30,7 @@ dist-ssr
 /test-results/
 /playwright-report/
 /coverage/
+
+# Android signing keys: never commit these
+*.jks
+*.keystore

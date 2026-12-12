@@ -21,7 +21,7 @@ Want to understand every line well enough to rebuild it yourself? Work through [
 
 | Tool | What it is for | Get it |
 | --- | --- | --- |
-| Node.js 22 LTS | Runs the build tools | [nodejs.org](https://nodejs.org) (pick "LTS") |
+| Node.js 24 LTS | Runs the build tools | [nodejs.org](https://nodejs.org) (pick "LTS") |
 | Git | Saves versions and talks to GitHub | [git-scm.com/downloads](https://git-scm.com/downloads) |
 | VS Code | Code editor (optional but recommended) | [code.visualstudio.com](https://code.visualstudio.com) |
 

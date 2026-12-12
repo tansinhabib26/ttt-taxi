@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TTT TAXI</string>
+    <string name="title_activity_main">TTT TAXI</string>
+    <string name="package_name">io.github.tansinhabib26.ttttaxi</string>
+    <string name="custom_url_scheme">io.github.tansinhabib26.ttttaxi</string>
+</resources>

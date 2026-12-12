@@ -4,6 +4,7 @@ import { reducer } from '../state/reducer'
 import { TaxiContext, type NewTrip, type TaxiApi } from '../state/TaxiContext'
 import { db } from './supabase'
 import { friendlyError, reportError } from '../lib/monitoring'
+import { watchPosition } from '../lib/geo'
 import { toDriver, toTrip, type CompanyRow, type DriverRow, type ProfileRow, type TripRow } from './mappers'
 
 /**
@@ -68,13 +69,8 @@ export function CloudProvider({ profile, company, children }: { profile: Profile
   // Drivers share their GPS position while online.
   useEffect(() => {
     const me = state.drivers.find((d) => d.id === meId)
-    if (!me || me.status === 'offline' || !('geolocation' in navigator)) return
-    const watch = navigator.geolocation.watchPosition(
-      (p) => void db().rpc('set_my_status', { p_status: 'available', p_lat: p.coords.latitude, p_lng: p.coords.longitude }),
-      () => {},
-      { enableHighAccuracy: true, maximumAge: 10_000 },
-    )
-    return () => navigator.geolocation.clearWatch(watch)
+    if (!me || me.status === 'offline') return
+    return watchPosition((p) => void db().rpc('set_my_status', { p_status: 'available', p_lat: p.lat, p_lng: p.lng }))
   }, [meId, state.drivers])
 
   const call = useCallback(async (fn: string, args: Record<string, unknown>) => {
