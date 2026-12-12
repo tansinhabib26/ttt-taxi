@@ -1,8 +1,8 @@
 # Publishes the demo to GitHub Pages after CI passes on main.
-# Turn it on once: repo Settings > Pages > Source: GitHub Actions, then add the
-# repository variable ENABLE_PAGES = true (Settings > Secrets and variables > Actions > Variables).
-# Until then it is skipped, so it never shows a red cross.
-# (If you deploy with Vercel instead, you can delete this file.)
+# Turn Pages on once: repo Settings > Pages > Source: GitHub Actions.
+# Live site: https://tansinhabib26.github.io/ttt-taxi/
+# To stop deploying here (for example if you move to Vercel), add the repository
+# variable ENABLE_PAGES = false (Settings > Secrets and variables > Actions > Variables).
 name: Deploy to GitHub Pages
 
 on:
@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name == 'workflow_dispatch' || (vars.ENABLE_PAGES == 'true' && github.event.workflow_run.conclusion == 'success')
+    if: github.event_name == 'workflow_dispatch' || (vars.ENABLE_PAGES != 'false' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
